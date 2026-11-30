@@ -1,5 +1,9 @@
 # 2023년 암종별 발생 현황
 
+**[대시보드 바로가기 — `index.html`](./index.html)**
+
+현재 GitHub Pages에서 대시보드가 공개되어 있지 않아, 위 링크는 HTML 파일 보기로 연결됩니다. 대시보드를 이용하려면 [`index.html` 다운로드](https://github.com/HSC-Class02/ajh_cancer/raw/refs/heads/main/index.html) 후 브라우저에서 열어 주세요. 차트를 표시하려면 인터넷 연결이 필요합니다.
+
 출처: [국가암정보센터 — 암종별 발생 현황](https://www.cancer.go.kr/lay1/S1T639C641/contents.do)
 
 `data/cancer_incidence_2023.csv`는 원문 표 2개를 통합한 UTF-8 CSV입니다. 남녀 전체·남자·여자별 주요 암 상위 10개와 집계 2개씩, 총 36행입니다.
